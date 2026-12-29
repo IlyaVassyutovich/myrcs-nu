@@ -47,6 +47,7 @@ source ($configDir | path join "nu_scripts" "custom-completions" "git" "git-comp
 source ($configDir | path join "addins.dotnet.nu")
 source ($configDir | path join "addins.git.nu")
 source ($configDir | path join "addins.ivlink.nu")
+source ($configDir | path join "addins.symlink.nu")
 
 oh-my-posh init --config ($configDir | path join "oh-my-posh.config.json") nu
 
