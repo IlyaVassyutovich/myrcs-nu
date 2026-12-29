@@ -51,5 +51,7 @@ source ($configDir | path join "addins.symlink.nu")
 
 oh-my-posh init --config ($configDir | path join "oh-my-posh.config.json") nu
 
+use nu_scripts/custom-completions/scoop/scoop-completions.nu *
+
 # This is not working D:
 # $nu.config-path | path dirname | ls $in | insert "filename" { |row| $row.name | path basename } | where filename =~ `^addins\..+\.nu$` | each { source $in.name }
